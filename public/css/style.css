@@ -1,0 +1,420 @@
+/* ==========================================
+   Jané Fleur - Dusty Rose Theme
+   ========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght=600;700&family=Poppins:wght=300;400;500;600;700&display=swap');
+
+/* --- Base & Reset --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #FDF8F6;
+  color: #333;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* --- Typography & Utility --- */
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 40px;
+  font-weight: 700;
+  color: #333;
+}
+
+.text-pink {
+  color: #B76E79;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  font-weight: 700;
+  color: #B76E79 !important;
+}
+
+.badge {
+  border-radius: 20px;
+}
+
+/* --- Buttons --- */
+.btn-pink {
+  background: #B76E79;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 24px;
+  transition: .3s;
+}
+
+.btn-pink:hover {
+  background: #9E5C66;
+  color: #fff;
+}
+
+/* --- Navbar --- */
+.navbar {
+  padding: 18px 0;
+  background: #fff !important;
+}
+
+.navbar-nav .nav-link {
+  color: #333;
+  font-weight: 500;
+  margin: 0 12px;
+  transition: .3s;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #B76E79;
+}
+
+.navbar i {
+  font-size: 18px;
+  color: #333;
+  transition: .3s;
+}
+
+.navbar i:hover {
+  color: #B76E79;
+}
+
+/* --- Hero Section --- */
+.hero {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 58px;
+  line-height: 1.2;
+}
+
+.hero p {
+  font-size: 17px;
+  color: #666;
+}
+
+.hero-img {
+  width: 100%;
+  max-width: 520px;
+  margin: auto;
+}
+
+/* --- Cards (Shared & Specific) --- */
+.category-card,
+.product-card,
+.feature-card,
+.testimonial-card,
+.login-card,
+.success-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, .08);
+}
+
+/* Hover Effects */
+.category-card:hover,
+.product-card:hover,
+.feature-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Category Card */
+.category-card {
+  padding: 35px 20px;
+  text-align: center;
+  transition: .3s;
+}
+
+.category-card i,
+.category-card .fs-1 {
+  font-size: 42px;
+  color: #B76E79;
+}
+
+.category-card h5 {
+  margin-top: 18px;
+  font-weight: 600;
+}
+
+/* Product Card */
+.product-card {
+  overflow: hidden;
+  transition: .3s;
+}
+
+.product-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.product-card .p-3 {
+  padding: 20px !important;
+}
+
+.product-card h5 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.product-card small {
+  color: #888;
+}
+
+.price {
+  color: #B76E79;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* Feature Card */
+.feature-card {
+  padding: 35px 25px;
+  text-align: center;
+  transition: .3s;
+}
+
+.feature-card i,
+.feature-card .fs-1 {
+  font-size: 42px;
+  color: #B76E79;
+  margin-bottom: 20px;
+}
+
+/* Testimonial Card */
+.testimonial-card {
+  padding: 30px;
+}
+
+/* Bootstrap Custom Card Override */
+.card {
+  border: none;
+  border-radius: 20px;
+}
+
+/* --- Promotion Section --- */
+.promo {
+  padding: 80px 0;
+}
+
+.promo-box {
+  background: #B76E79;
+  color: #fff;
+  border-radius: 25px;
+  padding: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* --- Forms & Pagination --- */
+.form-control,
+.form-select {
+  height: 52px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  box-shadow: none !important;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #B76E79;
+}
+
+textarea.form-control {
+  height: auto;
+  resize: none;
+}
+
+.pagination .page-link {
+  color: #B76E79;
+}
+
+.pagination .active .page-link {
+  background: #B76E79;
+  border-color: #B76E79;
+}
+
+/* --- Tables --- */
+.table th {
+  background: #F3E1E4;
+}
+
+.table td {
+  vertical-align: middle;
+}
+
+.table img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+}
+
+/* --- Auth / Login Section --- */
+.login-section {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+}
+
+.login-img {
+  max-width: 450px;
+}
+
+.login-card {
+  padding: 40px;
+}
+
+.login-card h2 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* --- Success Section --- */
+.success-section {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+}
+
+.success-card {
+  padding: 50px;
+}
+
+.success-icon {
+  font-size: 90px;
+  color: #28a745;
+}
+
+.order-info {
+  background: #f8f9fa;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+/* --- Footer --- */
+.footer {
+  background: #4A3B40;
+  color: #fff;
+  padding: 60px 0 20px;
+}
+
+.footer h4 {
+  font-family: 'Playfair Display', serif;
+}
+
+.footer h5 {
+  margin-bottom: 20px;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer ul li {
+  margin-bottom: 10px;
+}
+
+.footer a {
+  color: #fff;
+  transition: .3s;
+}
+
+.footer a:hover {
+  color: #E6C7B8;
+}
+
+/* Social Icons */
+.social {
+  display: flex;
+  gap: 12px;
+}
+
+.social a {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #B76E79;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  transition: .3s;
+}
+
+.social a:hover {
+  background: #fff;
+  color: #B76E79;
+}
+
+/* ==========================================
+   Media Queries (Responsive Design)
+   ========================================== */
+
+/* Large devices (tablets, less than 992px) */
+@media (max-width: 991px) {
+  .hero {
+    text-align: center;
+    padding: 70px 0;
+  }
+  
+  .hero h1 {
+    font-size: 42px;
+  }
+  
+  .hero-img {
+    margin-top: 40px;
+  }
+  
+  .promo-box {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+  
+  .login-img {
+    margin-bottom: 40px;
+  }
+}
+
+/* Small devices (phones, less than 576px) */
+@media (max-width: 576px) {
+  .section-title {
+    font-size: 30px;
+  }
+  
+  .hero h1 {
+    font-size: 34px;
+  }
+  
+  .logo {
+    font-size: 24px;
+  }
+  
+  .login-card,
+  .success-card {
+    padding: 30px 20px;
+  }
+}
